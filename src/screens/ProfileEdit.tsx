@@ -5,6 +5,8 @@ import {hooks} from '../hooks';
 import {custom} from '../custom';
 import {theme} from '../constants';
 import {components} from '../components';
+import backgroundImage from '../assets/other/01.png';
+import cameraImage from '../assets/other/05.png';
 
 export const ProfileEdit: React.FC = () => {
   const {pathname} = useLocation();
@@ -23,7 +25,7 @@ export const ProfileEdit: React.FC = () => {
   const renderImageBackground = (): JSX.Element => {
     return (
       <img
-        src={require('../assets/other/01.png')}
+        src={backgroundImage}
         alt='Sign In'
         style={{
           width: '100%',
@@ -71,7 +73,7 @@ export const ProfileEdit: React.FC = () => {
             style={{width: '100%', height: 'auto', borderRadius: '50%'}}
           />
           <img
-            src={require('../assets/other/05.png')}
+            src={cameraImage}
             alt='camera'
             style={{
               position: 'absolute',

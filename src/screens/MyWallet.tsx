@@ -8,19 +8,20 @@ import {hooks} from '../hooks';
 import {svg} from '../assets/svg';
 import {theme} from '../constants';
 import {components} from '../components';
+import cardImage from '../assets/other/12.png';
 
 const cards = [
   {
     id: 1,
-    image: require('../assets/other/12.png'),
+    image: cardImage,
   },
   {
     id: 2,
-    image: require('../assets/other/12.png'),
+    image: cardImage,
   },
   {
     id: 3,
-    image: require('../assets/other/12.png'),
+    image: cardImage,
   },
 ];
 

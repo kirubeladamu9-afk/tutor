@@ -8,6 +8,11 @@ import {hooks} from '../hooks';
 import {svg} from '../assets/svg';
 import {theme} from '../constants';
 import {components} from '../components';
+import gettingStartedIcon from '../assets/other/06.png';
+import profileIcon from '../assets/other/09.png';
+import purchaseIcon from '../assets/other/10.png';
+import courseTakingIcon from '../assets/other/11.png';
+import arrowIcon from '../assets/other/08.png';
 
 const FAQData = [
   {
@@ -46,25 +51,25 @@ const menu = [
   {
     id: 1,
     title: 'Getting started',
-    icon: require('../assets/other/06.png'),
+    icon: gettingStartedIcon,
     url: '',
   },
   {
     id: 2,
     title: 'profile',
-    icon: require('../assets/other/09.png'),
+    icon: profileIcon,
     url: '/tab-navigator',
   },
   {
     id: 3,
     title: 'Purchase',
-    icon: require('../assets/other/10.png'),
+    icon: purchaseIcon,
     url: '',
   },
   {
     id: 4,
     title: 'Course Taking',
-    icon: require('../assets/other/11.png'),
+    icon: courseTakingIcon,
     url: '',
   },
 ];
@@ -194,7 +199,7 @@ export const HelpAndSupport: React.FC = () => {
                 }}
               >
                 <img
-                  src={require('../assets/other/08.png')}
+                  src={arrowIcon}
                   alt='arrow'
                   style={{
                     width: '100%',

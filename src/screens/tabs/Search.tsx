@@ -119,7 +119,7 @@ export const Search: React.FC = () => {
             left: 20,
             top: 44,
             background:
-              'linear-gradient(90deg, rgba(246, 189, 229, 0.5) 0%, rgba(174, 183, 248, 0.5) 100%)',
+              'linear-gradient(90deg, rgba(255, 183, 94, 0.5) 0%, rgba(94, 154, 255, 0.5) 100%)',
             borderRadius: 5,
             ...utils.rowCenter(),
           }}

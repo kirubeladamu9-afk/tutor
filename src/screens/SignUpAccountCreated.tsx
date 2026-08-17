@@ -5,6 +5,7 @@ import {text} from '../text';
 import {hooks} from '../hooks';
 import {theme} from '../constants';
 import {components} from '../components';
+import successImage from '../assets/other/04.png';
 
 export const SignUpAccountCreated: React.FC = () => {
   const navigate = hooks.useNavigate();
@@ -40,7 +41,7 @@ export const SignUpAccountCreated: React.FC = () => {
         >
           <img
             alt='Success'
-            src={require('../assets/other/04.png')}
+            src={successImage}
             style={{width: '13.33%', height: 'auto', marginBottom: 10}}
           />
           <span

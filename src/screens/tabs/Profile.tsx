@@ -7,6 +7,7 @@ import {hooks} from '../../hooks';
 import {svg} from '../../assets/svg';
 import {theme} from '../../constants';
 import {components} from '../../components';
+import cameraImage from '../../assets/other/02.png';
 
 export const Profile: React.FC = () => {
   const location = useLocation();
@@ -56,7 +57,7 @@ export const Profile: React.FC = () => {
             style={{width: '100%', height: 'auto', borderRadius: '50%'}}
           />
           <img
-            src={require('../../assets/other/02.png')}
+            src={cameraImage}
             alt='camera'
             style={{
               position: 'absolute',

@@ -4,6 +4,7 @@ import {useLocation} from 'react-router-dom';
 import {hooks} from '../hooks';
 import {custom} from '../custom';
 import {components} from '../components';
+import cardImage from '../assets/other/12.png';
 
 export const AddANewCard: React.FC = () => {
   const location = useLocation();
@@ -40,7 +41,7 @@ export const AddANewCard: React.FC = () => {
         className='container'
       >
         <img
-          src={require('../assets/other/12.png')}
+          src={cardImage}
           alt='card'
           style={{
             width: '100%',
