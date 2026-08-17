@@ -35,7 +35,7 @@ export const RatingStars: React.FC<Props> = ({
         >
           <path
             d='m20 3.333 5.15 10.434 11.517 1.683-8.334 8.117L30.3 35.033 20 29.617 9.7 35.033l1.967-11.466-8.334-8.117 11.517-1.683L20 3.333Z'
-            fill={rating >= 1 ? '#FF2DAB' : '#D5CEFC'}
+            fill={rating >= 1 ? '#2563EB' : '#D5CEFC'}
           />
         </svg>
       </button>
@@ -50,7 +50,7 @@ export const RatingStars: React.FC<Props> = ({
         >
           <path
             d='m20 3.333 5.15 10.434 11.517 1.683-8.334 8.117L30.3 35.033 20 29.617 9.7 35.033l1.967-11.466-8.334-8.117 11.517-1.683L20 3.333Z'
-            fill={rating >= 2 ? '#FF2DAB' : '#D5CEFC'}
+            fill={rating >= 2 ? '#2563EB' : '#D5CEFC'}
           />
         </svg>
       </button>
@@ -65,7 +65,7 @@ export const RatingStars: React.FC<Props> = ({
         >
           <path
             d='m20 3.333 5.15 10.434 11.517 1.683-8.334 8.117L30.3 35.033 20 29.617 9.7 35.033l1.967-11.466-8.334-8.117 11.517-1.683L20 3.333Z'
-            fill={rating >= 3 ? '#FF2DAB' : '#D5CEFC'}
+            fill={rating >= 3 ? '#2563EB' : '#D5CEFC'}
           />
         </svg>
       </button>
@@ -80,7 +80,7 @@ export const RatingStars: React.FC<Props> = ({
         >
           <path
             d='m20 3.333 5.15 10.434 11.517 1.683-8.334 8.117L30.3 35.033 20 29.617 9.7 35.033l1.967-11.466-8.334-8.117 11.517-1.683L20 3.333Z'
-            fill={rating >= 4 ? '#FF2DAB' : '#D5CEFC'}
+            fill={rating >= 4 ? '#2563EB' : '#D5CEFC'}
           />
         </svg>
       </button>
@@ -95,7 +95,7 @@ export const RatingStars: React.FC<Props> = ({
         >
           <path
             d='m20 3.333 5.15 10.434 11.517 1.683-8.334 8.117L30.3 35.033 20 29.617 9.7 35.033l1.967-11.466-8.334-8.117 11.517-1.683L20 3.333Z'
-            fill={rating >= 5 ? '#FF2DAB' : '#D5CEFC'}
+            fill={rating >= 5 ? '#2563EB' : '#D5CEFC'}
           />
         </svg>
       </button>
