@@ -5,6 +5,8 @@ import {text} from '../text';
 import {hooks} from '../hooks';
 import {theme} from '../constants';
 import {components} from '../components';
+import backgroundImage from '../assets/other/03.png';
+import successImage from '../assets/other/04.png';
 
 export const PaymentSuccess: React.FC = () => {
   const navigate = hooks.useNavigate();
@@ -24,7 +26,7 @@ export const PaymentSuccess: React.FC = () => {
   const renderImageBackground = (): JSX.Element => {
     return (
       <img
-        src={require('../assets/other/03.png')}
+        src={backgroundImage}
         alt='Sign In'
         style={{
           width: '100%',
@@ -56,7 +58,7 @@ export const PaymentSuccess: React.FC = () => {
         >
           <img
             alt='Success'
-            src={require('../assets/other/04.png')}
+            src={successImage}
             style={{width: '13.33%', height: 'auto', marginBottom: 10}}
           />
           <span

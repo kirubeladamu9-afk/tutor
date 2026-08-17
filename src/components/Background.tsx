@@ -1,5 +1,7 @@
 import React, {useState, useEffect} from 'react';
 import {useLocation} from 'react-router-dom';
+import backgroundImage from '../assets/other/01.png';
+import alternateBackgroundImage from '../assets/other/03.png';
 
 type Props = {
   version: 1 | 2;
@@ -9,7 +11,7 @@ export const Background: React.FC<Props> = ({version}): JSX.Element | null => {
   if (version === 1) {
     return (
       <img
-        src={require('../assets/other/01.png')}
+        src={backgroundImage}
         alt='Sign In'
         style={{
           width: '100%',
@@ -29,7 +31,7 @@ export const Background: React.FC<Props> = ({version}): JSX.Element | null => {
   if (version === 2) {
     return (
       <img
-        src={require('../assets/other/03.png')}
+        src={alternateBackgroundImage}
         alt='Sign In'
         style={{
           width: '100%',

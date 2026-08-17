@@ -8,6 +8,7 @@ import {custom} from '../custom';
 import {svg} from '../assets/svg';
 import {theme} from '../constants';
 import {components} from '../components';
+import logoImage from '../assets/other/04.png';
 
 export const SignUp: React.FC = () => {
   const navigate = hooks.useNavigate();
@@ -30,7 +31,7 @@ export const SignUp: React.FC = () => {
   const renderLogo = (): JSX.Element => {
     return (
       <img
-        src={require('../assets/other/04.png')}
+        src={logoImage}
         alt='logo'
         style={{
           margin: '0 auto',
